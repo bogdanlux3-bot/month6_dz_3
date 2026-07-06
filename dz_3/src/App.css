@@ -1,0 +1,11 @@
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 32px;
+  color: #664141;
+}

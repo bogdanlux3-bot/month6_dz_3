@@ -1,0 +1,19 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form textarea {
+  padding: 6px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  padding: 6px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
